@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shopapp
+  labels:
+    project: shopapp
+    env: production
